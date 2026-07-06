@@ -1,0 +1,1 @@
+body{font-family:Arial;background:#f7f3ef;margin:0}header{background:#4b2e1f;color:#fff;padding:30px;text-align:center}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;padding:20px}.card{background:#fff;padding:20px;border-radius:10px;box-shadow:0 2px 8px #0002;text-align:center}
